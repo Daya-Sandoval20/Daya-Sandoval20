@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hola, soy Dayana Sandoval 👋
 
-<!--
-**Daya-Sandoval20/Daya-Sandoval20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería de sistemas e informática en Universidad Tecnológica del Perú.
 
-Here are some ideas to get you started:
+## Lo que estoy haciendo
+- 🔭 Aprendiendo Java, Python y Neovim
+- 🌱 Explorando desarrollo web
+- 📫 Escríbeme a: dayana.sandovaln@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![Neovim](https://img.shields.io/badge/-Neovim-57A143?logo=neovim&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
